@@ -200,7 +200,7 @@ http://localhost:8000/start.html
 
 仓库中的 GitHub Actions 工作流会在 `main` 分支的 `prototype/` 内容更新后，自动将这组静态 HTML 页面发布到 GitHub Pages。首次发布前，请在仓库的 **Settings → Pages → Build and deployment** 中将 **Source** 设为 **GitHub Actions**。
 
-发布完成后，客户展示入口为站点地址加 `/start.html`，报价首页为站点地址根路径。
+发布完成后，客户展示入口为站点地址加 `/prototype/start.html`，回收小程序报价首页为站点地址加 `/prototype/`。站点根路径用于金价大屏展示。
 
 ### 页面切换
 每个页面右上角都有固定的导航按钮，可以快速切换页面：

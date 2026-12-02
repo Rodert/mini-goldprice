@@ -4,6 +4,13 @@
 
 **沪金汇（HJH）**是一个贵金属回收店铺的微信小程序，用于展示店铺的回购和销售价格，提供在线预约、价格计算等服务。适用于黄金回收店、典当行、贵金属交易商等实体店铺。
 
+## 🌐 客户展示入口
+
+- [金价展示大屏](./gold-display-standalone/index.html)：横屏展示金价、珠宝图片和底部滚动提示
+- [回收小程序 HTML 原型](./prototype/start.html)：进入报价、预约回收、价格计算器和个人中心页面
+
+GitHub Pages 发布后，站点根路径展示金价大屏，`/prototype/start.html` 进入回收小程序原型。
+
 ## 🎯 项目定位
 
 - **业务类型**：贵金属回收/销售商店
@@ -47,7 +54,10 @@
 
 ```
 mini-goldprice/
-├── prototype/                 # HTML原型图
+├── gold-display-standalone/   # 横屏金价展示大屏
+│   ├── index.html            # 大屏入口
+│   └── README.md             # 大屏说明文档
+├── prototype/                 # 回收小程序 HTML 原型图
 │   ├── start.html            # 导航页（推荐从这里开始）
 │   ├── index.html            # 报价首页
 │   ├── appointment.html      # 预约回收页
@@ -58,6 +68,8 @@ mini-goldprice/
 ```
 
 ## 🎨 原型图预览
+
+![珠宝金价小程序功能概览](./珠宝金价小程序功能概览.png)
 
 ### 快速开始
 ```bash

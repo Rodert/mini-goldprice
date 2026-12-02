@@ -14,6 +14,10 @@
 
 ## 🚀 快速开始
 
+此页面是仓库 GitHub Pages 的金价大屏首页。发布后访问站点根路径即可展示大屏，回收小程序 HTML 原型位于 `/prototype/start.html`。
+
+页面使用 HTTPS 托管时，浏览器会拦截当前配置中的 HTTP 金价 API 请求，页面会退回到 `app.js` 中的模拟数据。若需在 GitHub Pages 展示实时价格，API 需要提供可跨域访问的 HTTPS 地址。
+
 ### 1. 准备资源文件（可选）
 
 在 `assets/` 目录下添加以下文件：

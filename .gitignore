@@ -1,0 +1,14 @@
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
